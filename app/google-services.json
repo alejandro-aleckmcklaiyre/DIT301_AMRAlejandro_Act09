@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "901796830155",
+    "firebase_url": "https://fir-chatapp-4ddf5-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "fir-chatapp-4ddf5",
+    "storage_bucket": "fir-chatapp-4ddf5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:901796830155:android:43e8ac84e4a02957c6344e",
+        "android_client_info": {
+          "package_name": "com.example.firebasechatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgHZF1EFdMA6Kl47Cos8BDZMS-3H_qxiY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
